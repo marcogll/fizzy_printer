@@ -1,0 +1,10 @@
+{
+  "api_url": "https://fizzy.soul23.cloud",
+  "token": "sdhM47xG6B5zm7Fpto6ZpCM8",
+  "account_slug": "1",
+  "printer_name": "XP-58IIH",
+  "logo_url": "https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/s23_logo.svg",
+  "interval_minutos": 5,
+  "horas_para_recordatorio": 24,
+  "printer_ancho_mm": 58
+}
