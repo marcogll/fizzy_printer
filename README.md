@@ -1,6 +1,40 @@
-# Receipt Printer Task Manager
+<p align="center">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
+</p>
 
-A Python-based task management system that prints tasks to a thermal receipt printer and integrates with various services.
+<h1 align="center">Receipt Printer Task Manager</h1>
+
+<p align="center">
+  Python-based task management system that prints tasks to a thermal receipt printer and integrates with multiple services.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenAI-3a3a3a?style=flat-square&logo=openai&logoColor=white">
+  <img src="https://img.shields.io/badge/Gmail-3a3a3a?style=flat-square&logo=gmail&logoColor=white">
+  <img src="https://img.shields.io/badge/Telegram-3a3a3a?style=flat-square&logo=telegram&logoColor=white">
+</p>
+
+---
+
+## Description
+
+Python-based task management system that prints tasks to a thermal receipt printer and integrates with multiple services. Extracts tasks from Gmail automatically, parses and prioritizes them with AI, and detects duplicates using vector embeddings.
+
+Integrates Gmail, Slack, Calendar and Notion via Arcade.dev, with OpenAI for task parsing and a local SQLite database (or Turso) for storage.
 
 ## Features
 
