@@ -17,6 +17,9 @@
 
 <h1 align="center">Receipt Printer Task Manager</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Python-based task management system that prints tasks to a thermal receipt printer and integrates with multiple services.
 </p>
